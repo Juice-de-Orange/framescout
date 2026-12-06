@@ -1,5 +1,8 @@
 # Framescout
 
+> **Paused.** I'm not developing or supporting this project right now. The repository is
+> archived and read-only: no new issues, pull requests or discussions. I may pick it up again later.
+
 > Wildlife-camera frame pipeline — picks the best frame from every NVR clip, runs a two-stage
 > detector chain and ships structured observations to MQTT, webhooks or your own app.
 > Source × Detector × Sink plugins in TypeScript. Apache-2.0.
@@ -182,8 +185,7 @@ a real Reolink hub, a real MegaDetector or DeepFaune service, Home Assistant, MQ
 authentication, the webhook and HTTP-multipart sinks, and the `linux/arm64` image. The devices and
 firmware the Reolink source was written against are listed under
 [Tested firmwares](docs/sources/reolink-hub.md#tested-firmwares); they were not re-tested in these
-checks. If you run one of the unverified pieces, a report in the issues — working or not — is
-welcome.
+checks.
 
 ### Known limitations
 
@@ -196,8 +198,7 @@ welcome.
 
 ## Contributing
 
-Contributions are welcome — start with [CONTRIBUTING.md](CONTRIBUTING.md) and the issues labelled
-[`good first issue`](https://github.com/Juice-de-Orange/framescout/labels/good%20first%20issue).
+Contribution conventions are in [CONTRIBUTING.md](CONTRIBUTING.md).
 Security reports: see [SECURITY.md](SECURITY.md). This project follows the
 [Contributor Covenant](CODE_OF_CONDUCT.md).
 
